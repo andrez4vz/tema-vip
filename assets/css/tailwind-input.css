@@ -1,0 +1,15 @@
+/*
+ * VISIONiQ Theme — Tailwind CSS Input
+ *
+ * This file is the source entry point for the Tailwind CSS build process.
+ * It imports Tailwind's layers (base, components, utilities).
+ * The compiled output goes to assets/css/tailwind.css
+ *
+ * Build commands:
+ *   npm run dev       — Watch mode (development)
+ *   npm run build     — Production minified
+ *   npm run build:expanded — Production (readable, for debugging)
+ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
